@@ -2,7 +2,7 @@ name: GitHub Pages に公開
 
 on:
   push:
-    branches: [main, claude/admiring-einstein-3oehwf]
+    branches: [main]
   workflow_dispatch:
 
 permissions:

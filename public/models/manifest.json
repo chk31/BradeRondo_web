@@ -1,0 +1,11 @@
+{
+  "models": [
+    {
+      "id": "sample-imitation",
+      "name": "見本モデル",
+      "note": "「ふつう」の手を真似て学習した小さなモデル",
+      "file": "sample-imitation.onnx",
+      "encodingVersion": 1
+    }
+  ]
+}

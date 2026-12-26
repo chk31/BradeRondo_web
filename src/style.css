@@ -94,7 +94,7 @@ button.card:hover:not(:disabled) { border-color: var(--c); }
 .field { display: grid; gap: 6px; }
 .lane { min-height: 72px; display: flex; gap: 6px; overflow-x: auto; align-items: center; padding: 4px 10px; background: #191a21; border-radius: 6px; }
 .facedown { position: relative; opacity: .75; }
-.facedown span:last-child { position: absolute; right: 6px; top: 8px; font-size: .6875rem; background: var(--bg); padding: 0 4px; border-radius: 3px; }
+.facedown > span { position: absolute; right: 6px; top: 8px; font-size: .6875rem; background: var(--bg); padding: 0 4px; border-radius: 3px; }
 .facedown .card { border-style: dashed; }
 .facedown .lim { display: none; }
 .hand { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
